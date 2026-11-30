@@ -1,9 +1,18 @@
-# COD-7060 / COD-7050 dev5 check (temporary, reverted after the test): add a codesec.yaml back to main after it was
-# removed in #26. Both values differ from the tenant settings but change nothing for this repository's scans.
+# COD-7060 / COD-7050 dev5 check (temporary, reverted after the test): a codesec.yaml on main after it was removed in
+# #26. enabled and pullRequest repeat the current dev5 settings; acfLocations and kustomize differ from the tenant
+# settings but change nothing for this repository's scans.
 default:
   sca:
+    enabled: true
+    pullRequest:
+      statusCheck: any
+      statusComments: all
     scan:
       acfLocations: 4
   iac:
+    enabled: true
+    pullRequest:
+      statusCheck: any
+      statusComments: all
     scan:
       kustomize: false
