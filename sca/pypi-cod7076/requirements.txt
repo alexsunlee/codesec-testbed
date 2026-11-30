@@ -1,0 +1,3 @@
+# COD-7076 fixture: an exception for CVE-2021-31542 is set for this repository on dev5, so Django 3.2.0 must be
+# reported with its other CVEs but without CVE-2021-31542.
+Django==3.2.0

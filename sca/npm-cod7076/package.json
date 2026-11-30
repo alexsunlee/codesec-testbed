@@ -1,8 +1,0 @@
-{
-  "name": "codesec-testbed-cod7076",
-  "version": "1.0.0",
-  "description": "COD-7076 fixture: an exception for CVE-2020-11022 is set for this repository on dev5, so jquery 3.4.1 must be reported with CVE-2020-11023 only.",
-  "dependencies": {
-    "jquery": "3.4.1"
-  }
-}
