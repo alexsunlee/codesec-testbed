@@ -1,0 +1,9 @@
+# COD-7060 / COD-7050 dev5 check (temporary, reverted after the test): add a codesec.yaml back to main after it was
+# removed in #26. Both values differ from the tenant settings but change nothing for this repository's scans.
+default:
+  sca:
+    scan:
+      acfLocations: 4
+  iac:
+    scan:
+      kustomize: false
