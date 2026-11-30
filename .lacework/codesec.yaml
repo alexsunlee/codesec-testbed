@@ -1,0 +1,6 @@
+# COD-7119 dev5 check: the IaC status check fails only on Critical findings, while the comment lists all.
+default:
+  iac:
+    pullRequest:
+      statusCheck: critical
+      statusComments: all
