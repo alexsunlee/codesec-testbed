@@ -1,0 +1,4 @@
+# SCA 0.1.121 dev5 release check. Same pins as the COD-6658 check (PR #31),
+# which reported 2 packages with 12 CVEs on Nov 24.
+pycrypto==2.6.1
+Werkzeug==2.2.2
